@@ -1,5 +1,3 @@
-# ExoTETHyS - FAQ
-
 We report here the answers to some of the frequently asked questions from the users of ExoTETHyS.  
 If you cannot find the answer to your question, do not hesitate to raise an issue or to contact by e-mail giuseppe.morello.11@ucl.ac.uk.
 
