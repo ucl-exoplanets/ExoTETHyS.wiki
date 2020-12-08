@@ -10,7 +10,7 @@ The Stagger_2015 relies on fully 3D hydrodynamic models, but it only contains sp
 
 | Stellar Models Grids | Geometry | Range T_eff (K) | Range log(g) | Range [M/H] | Range Lambda (micron) | References |
 | -------------------- | :-------: |:------------:| :------------: | :------------: | :------------: | :--------: |
-| <sub> Phoenix_2012_13 </sub> | <sub> S1 </sub> | <sub> 3000 - 10000 </sub> | <sub> 0.0 - 6.0 </sub> | <sub> 0.0 </sub> | <sub> 0.25 - 10 </sub> | <sub> Claret et al. [2012](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) , [2013](https://www.aanda.org/articles/aa/pdf/2013/04/aa20942-12.pdf) </sub> |
+| <small> Phoenix_2012_13 </small> | <small> S1 </small> | <small> 3000 - 10000 </small> | <small> 0.0 - 6.0 </small> | <small> 0.0 </small> | <small> 0.25 - 10 </small> | <small> Claret et al. [2012](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) , [2013](https://www.aanda.org/articles/aa/pdf/2013/04/aa20942-12.pdf) </small> |
 
 
 ### I have got an error ending with `urllib.error.ContentTooShortError: <urlopen error retrieval incomplete: got only number1 out of number2 bytes>`. Why did it happen?
