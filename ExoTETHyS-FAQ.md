@@ -10,7 +10,11 @@ The Stagger_2015 relies on fully 3D hydrodynamic models, but it only contains sp
 
 | Grid Name | Geometry | T<sub>eff</sub> (K) | log(g) | [M/H] | Lambda (micron) | Refs |
 | -------------------- | :-------: |:---------------:| :------------: | :------------: | :------------: | :--------: |
-| Phoenix_2012_13 | S1 | 3000 - 10000 | 0.0 - 6.0 | 0.0 | 0.25 - 10 | [C12](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) , [C13](https://www.aanda.org/articles/aa/pdf/2013/04/aa20942-12.pdf) |
+| Phoenix_2012_13 | S1 | 3000 - 10000 | 0.0 - 6.0 | 0.0 | 0.25 - 10 | [Cl12](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) , [Cl13](https://www.aanda.org/articles/aa/pdf/2013/04/aa20942-12.pdf) |
+| Phoenix_drift_2012 | S1 | 1500 - 3000 | 2.5 - 5.5 | 0.0 | 0.001 - 950 | [Cl12](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) |
+| Phoenix_2018 | S1 | 2300 - 12000 | 0.0 - 6.0 | 0.0 | 0.05 - 2.6 | [Cl18](https://www.aanda.org/articles/aa/pdf/2018/10/aa33060-18.pdf) |
+| Atlas_2000 | P-P | 3500 - 50000 | 0.0 - 5.0 | -5.0 - 1.0 | 0.009 - 160 | [Cl00](http://articles.adsabs.harvard.edu/pdf/2000A%26A...363.1081C) |
+| Stagger_2015 | S3 | 4000 - 7000 | 1.5 - 5.0 | -2.0 - 0.5 | 0.2 - 1 | [Ma15](https://www.aanda.org/articles/aa/pdf/2015/01/aa23804-14.pdf), [Ch18](https://www.aanda.org/articles/aa/pdf/2018/03/aa32147-17.pdf) |
 
 
 ### I have got an error ending with `urllib.error.ContentTooShortError: <urlopen error retrieval incomplete: got only number1 out of number2 bytes>`. Why did it happen?
