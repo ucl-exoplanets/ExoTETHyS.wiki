@@ -7,7 +7,7 @@ For JWST and Ariel calculations, we recommend using Phoenix_2012_13 and Phoenix_
 The Atlas_2000 grid has the broadest coverage in wavelength and stellar parameters, albeit using ancient physical inputs and plane-parallel geometry. We recommend using Atlas_2000 only for stellar temperatures and/or wavelengths not covered by other grids. Note that the Phoenix models should be preferred even for stars with non-solar metallicity, despite all Phoenix models have been calculated with solar metallicity.  
 The Stagger_2015 relies on fully 3D hydrodynamic models, but it only contains spectra between 0.2 and 1 micron for stars with effective temperatures between 4000 K and 7000 K.
 
-| Stellar Models Grids | Geometry     | Range T_eff (K) | Range log(g) | Range [M/H] | Range Lambda (micron) | References |
+| Stellar Models Grids | Geometry | Range T_eff (K) | Range log(g) | Range [M/H] | Range Lambda (micron) | References |
 | -------------------- | :-------: |:------------:| :------------: | :------------: | :------------: | :--------: |
 | Phoenix_2012_13 | S1 | 3000 - 10000 | 0.0 - 6.0 | 0.0 | 0.25 - 10 | Claret et al. [2012](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) , [2013](https://www.aanda.org/articles/aa/pdf/2013/04/aa20942-12.pdf) |
 
