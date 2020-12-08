@@ -9,7 +9,7 @@ The Stagger_2015 relies on fully 3D hydrodynamic models, but it only contains sp
 
 ### I have got an error ending with `urllib.error.ContentTooShortError: <urlopen error retrieval incomplete: got only number1 out of number2 bytes>`. Why did it happen?
 The run failed to download a file from the online database. It was the latest file for which it appeared the message `Downloading...  filename.pickle`.
-You should remove this file from the database using the subpackage [manage_database](../blob/master/user_manuals/manage_database_manual.adoc), then try to repeat the same run. If the problem persists, most likely due to poor internet connection or some security settings, you can ask the models that you need by e-mail giuseppe.morello.11@ucl.ac.uk.
+You should remove this file from your local database using the subpackage [manage_database](../blob/master/user_manuals/manage_database_manual.adoc), then try to repeat the same run. If the problem persists, most likely due to poor internet connection or some security settings, you can ask the models that you need by e-mail giuseppe.morello.11@ucl.ac.uk.
 
 ### I have got an error ending with `_pickle.UnpicklingError: pickle data was truncated`. Why did it happen?
 One of the files in your local database is corrupted, most likely because of issues during its download during a previous run. It is the latest file for which it appeared the message `File already here...  filename.pickle`. You should remove this file from the database using the subpackage [manage_database](../blob/master/user_manuals/manage_database_manual.adoc), then try to repeat the same run.
