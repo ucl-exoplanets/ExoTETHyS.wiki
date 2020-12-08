@@ -8,7 +8,7 @@ The Atlas_2000 grid has the broadest coverage in wavelength and stellar paramete
 The Stagger_2015 relies on fully 3D hydrodynamic models, but it only contains spectra between 0.2 and 1 micron for stars with effective temperatures between 4000 K and 7000 K.
 
 
-| Stellar Models Grids | Geometry | Range T<sub>eff</sub> (K) | Range log(g) | Range [M/H] | Range Lambda (micron) | References |
+| Stellar Models Grids | Geometry | Range T<sub>eff</sub> (K) | Range log(g) | Range [M/H] | Range Lambda (micron) | Refs |
 | -------------------- | :-------: |:---------------:| :------------: | :------------: | :------------: | :--------: |
 | Phoenix_2012_13 | S1 | 3000 - 10000 | 0.0 - 6.0 | 0.0 | 0.25 - 10 | Claret et al. [2012](https://www.aanda.org/articles/aa/pdf/2012/10/aa19849-12.pdf) , [2013](https://www.aanda.org/articles/aa/pdf/2013/04/aa20942-12.pdf) |
 
